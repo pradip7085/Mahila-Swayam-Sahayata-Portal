@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#fff7ed"/>
+  <g stroke="#92400e" stroke-width="3">
+    <path d="M145 75 Q145 55 155 75" fill="none"/>
+    <path d="M125 135 Q150 90 175 135 Z" fill="#15803d"/>
+    <circle cx="132" cy="148" r="7" fill="#f97316"/><circle cx="150" cy="152" r="7" fill="#fbbf24"/><circle cx="168" cy="148" r="7" fill="#f97316"/>
+    <path d="M245 75 Q245 55 255 75" fill="none"/>
+    <path d="M225 135 Q250 90 275 135 Z" fill="#15803d"/>
+    <circle cx="232" cy="148" r="7" fill="#f97316"/><circle cx="250" cy="152" r="7" fill="#fbbf24"/><circle cx="268" cy="148" r="7" fill="#f97316"/>
+  </g>
+  <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#14532d">Handcrafted Silk Thread Jhumkas</text>
+</svg>

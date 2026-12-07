@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#ecfdf5"/>
+  <rect x="115" y="100" width="170" height="125" rx="12" fill="#f97316" stroke="#9a3412" stroke-width="4"/>
+  <rect x="108" y="82" width="184" height="28" rx="8" fill="#ea580c" stroke="#9a3412" stroke-width="4"/>
+  <rect x="188" y="82" width="24" height="143" fill="#15803d"/>
+  <path d="M200 82 Q165 45 182 82 Q235 45 200 82" fill="#16a34a"/>
+  <text x="200" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#14532d">Rural Artisan Eco Gift Hamper</text>
+</svg>
